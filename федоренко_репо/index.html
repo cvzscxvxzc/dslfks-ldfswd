@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🍩 Конструктор пончиков</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🍩 Собери свой идеальный пончик 🍩</h1>
+
+        <div class="game-area">
+            <!-- Левая часть: холст с пончиком -->
+            <div class="donut-canvas">
+                <h2>Твой пончик</h2>
+                <div class="donut-display">
+                    <!-- Основа (тесто) -->
+                    <div class="donut-base donut-base-{{base}}" id="donutBase"></div>
+                    <!-- Глазурь (накладывается поверх основы) -->
+                    <div class="donut-glaze donut-glaze-{{glaze}}" id="donutGlaze"></div>
+                    <!-- Посыпка (накладывается поверх глазури) -->
+                    <div class="donut-sprinkles donut-sprinkles-{{sprinkles}}" id="donutSprinkles"></div>
+                </div>
+                <p class="donut-name" id="donutName">Начинка: Классическая</p>
+            </div>
+
+            <!-- Правая часть: панель управления -->
+            <div class="control-panel">
+                <h2>Выбери ингредиенты</h2>
+
+                <!-- Выбор основы (теста) -->
+                <div class="control-section">
+                    <h3>🍪 Основа:</h3>
+                    <div class="options">
+                        <button class="option-btn base-btn active" data-base="classic">Классическое</button>
+                        <button class="option-btn base-btn" data-base="chocolate">Шоколадное</button>
+                        <button class="option-btn base-btn" data-base="red-velvet">Красный бархат</button>
+                    </div>
+                </div>
+
+                <!-- Выбор глазури -->
+                <div class="control-section">
+                    <h3>🍬 Глазурь:</h3>
+                    <div class="options">
+                        <button class="option-btn glaze-btn active" data-glaze="none">Без глазури</button>
+                        <button class="option-btn glaze-btn" data-glaze="strawberry">Клубничная</button>
+                        <button class="option-btn glaze-btn" data-glaze="chocolate">Шоколадная</button>
+                        <button class="option-btn glaze-btn" data-glaze="vanilla">Ванильная</button>
+                    </div>
+                </div>
+
+                <!-- Выбор посыпки -->
+                <div class="control-section">
+                    <h3>✨ Посыпка:</h3>
+                    <div class="options">
+                        <button class="option-btn sprinkles-btn active" data-sprinkles="none">Без посыпки</button>
+                        <button class="option-btn sprinkles-btn" data-sprinkles="colorful">Разноцветная</button>
+                        <button class="option-btn sprinkles-btn" data-sprinkles="chocolate">Шоколадная</button>
+                        <button class="option-btn sprinkles-btn" data-sprinkles="nuts">Орешки</button>
+                    </div>
+                </div>
+
+                <!-- Кнопка сброса -->
+                <button class="reset-btn" id="resetBtn">🔄 Сбросить настройки</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
